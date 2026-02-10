@@ -1,6 +1,6 @@
 <html><head></head><body><h1>Ways of Working</h1>
 <h2>Project Overview</h2>
-<p>This document defines the ways of working for the <strong>Network Automation Platform</strong> — a POC/MVP built on Infrahub, Temporal, and Containerlab with Nokia SR Linux, deployed on GCP. It covers our branching strategy, development workflow, code quality standards, testing expectations, and release process.</p>
+<p>This document defines the ways of working for the <strong>Network Automation Platform</strong> - a POC/MVP built on Infrahub, Temporal, and Containerlab with Nokia SR Linux, deployed on GCP. It covers our branching strategy, development workflow, code quality standards, testing expectations, and release process.</p>
 <p>Everyone contributing to this repository should read and follow these guidelines.</p>
 <hr>
 <h2>Repository Structure</h2>
